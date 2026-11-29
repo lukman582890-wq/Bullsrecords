@@ -2,6 +2,12 @@
 <html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // Auto-redirect from .workers.dev to primary custom domain
+    if (window.location.hostname === 'bullsrecords-web.l666.workers.dev') {
+      window.location.replace('https://bullsrecords.x666.my.id' + window.location.pathname + window.location.search + window.location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title id="page-title">Bullsrecords | Studio Jasa Mixing & Mastering Audio Profesional</title>
   <meta name="description" id="meta-description" content="Layanan jasa Mixing & Mastering audio profesional untuk musisi, produser, dan label. Standar rilis Spotify, Apple Music, dan Vinyl.">
